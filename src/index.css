@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #475569;
+  }
+}
+
+@layer utilities {
+  .text-water-300 { color: #7dd3fc; }
+  .text-water-400 { color: #38bdf8; }
+  .text-water-600 { color: #0284c7; }
+  .text-water-700 { color: #0369a1; }
+  .text-water-800 { color: #075985; }
+  .bg-water-50 { background-color: #f0f9ff; }
+  .bg-water-100 { background-color: #e0f2fe; }
+  .bg-water-600 { background-color: #0284c7; }
+  .bg-water-700 { background-color: #0369a1; }
+  .border-water-300 { border-color: #7dd3fc; }
+  .border-water-400 { border-color: #38bdf8; }
+  .border-water-600 { border-color: #0284c7; }
+  .from-water-500 { --tw-gradient-from: #0ea5e9; }
+  .to-water-700 { --tw-gradient-to: #0369a1; }
+}
